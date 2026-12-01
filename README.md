@@ -1,4 +1,6 @@
+![](documentation/mirage-logo.png)
+
 # MIRAGE
 Mathematica Imaging and Ray tracing in Astrophysical and Gravitational Environments
 
-![](documentation/mirage-logo.png)
+A standalone, lightweight Mathematica ray tracer.
