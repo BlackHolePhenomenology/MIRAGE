@@ -1,0 +1,138 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 14.2' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[      4628,        130]
+NotebookOptionsPosition[      4242,        115]
+NotebookOutlinePosition[      4671,        132]
+CellTagsIndexPosition[      4628,        129]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"(*", " ", "metric", " ", "*)"}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"$Assumptions", "=", 
+     RowBox[{"{", 
+      RowBox[{"r", ">", "0"}], "}"}]}], ";"}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{
+     RowBox[{"AA", "[", "r_", "]"}], ":=", 
+     RowBox[{"1", "-", 
+      RowBox[{"2", 
+       RowBox[{"GM", " ", "/", "r"}]}]}]}], ";"}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{
+     RowBox[{"BB", "[", "r_", "]"}], ":=", 
+     RowBox[{"1", "-", 
+      RowBox[{"2", 
+       RowBox[{"GM", " ", "/", "r"}]}]}]}], ";"}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{
+     RowBox[{"CC", "[", "r_", "]"}], ":=", "r"}], ";"}], 
+   "\[IndentingNewLine]", "\[IndentingNewLine]", 
+   RowBox[{"(*", " ", 
+    RowBox[{
+     RowBox[{"unit", " ", 
+      RowBox[{"choice", ":", " ", "GM"}]}], "=", "1"}], " ", "*)"}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"GM", "=", "1"}], ";"}], "\[IndentingNewLine]", 
+   "\[IndentingNewLine]", 
+   RowBox[{"(*", " ", 
+    RowBox[{"target", " ", "resolution"}], " ", "*)"}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"resx", "=", "128"}], ";"}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"resz", "=", "128"}], ";"}], "\[IndentingNewLine]", 
+   "\[IndentingNewLine]", 
+   RowBox[{"(*", " ", 
+    RowBox[{"BH", " ", "proper", " ", "motion"}], " ", "*)"}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"x0", "=", 
+     RowBox[{
+      RowBox[{"-", "20.00"}], "GM"}]}], ";"}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"z0", "=", 
+     RowBox[{
+      RowBox[{"-", "3.00"}], "GM"}]}], ";"}], "\[IndentingNewLine]", 
+   "\[IndentingNewLine]", 
+   RowBox[{"(*", " ", 
+    RowBox[{"lensing", " ", "geometry"}], " ", "*)"}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"dOL", "=", 
+     RowBox[{"20", "GM"}]}], ";"}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"dLS", "=", 
+     RowBox[{"20", "GM"}]}], ";"}], "\[IndentingNewLine]", 
+   "\[IndentingNewLine]", 
+   RowBox[{"(*", " ", 
+    RowBox[{"optimal", " ", "FOV"}], " ", "*)"}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"\[Alpha]FOV", "=", 
+     RowBox[{"120", 
+      RowBox[{"(", 
+       RowBox[{"\[Pi]", "/", "180"}], ")"}]}]}], ";"}], "\[IndentingNewLine]",
+    "\[IndentingNewLine]", 
+   RowBox[{"(*", " ", 
+    RowBox[{"observation", " ", "angle", " ", "in", " ", "degrees"}], " ", 
+    "*)"}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"inc", "=", 
+     RowBox[{"0", 
+      RowBox[{"(", 
+       RowBox[{"\[Pi]", "/", "180"}], ")"}]}]}], ";"}], "\[IndentingNewLine]",
+    "\[IndentingNewLine]"}]}]], "Input",
+ CellChangeTimes->CompressedData["
+1:eJwl0X8sFGAYB3DUcnKhTXYbi9ukG0qz3LCr7uZHTkWplUQOdzo/RvMjZzVd
+Rd0YI7YoSeT8SMW5M+Swu0sXGtpxN85qdlt1OVG3sWjrfZ7+ePfZ8z57332f
+96Wn5sYJ7GxsbNhkgWPp0vLJGguHZaivACmMIy0fiVRabCu45p7QAXZX6rvA
+YAedp4UoL1tCGdxeIfehhWOsZGeCU/yGK9HE8IAuVHeJ8jhNTe7xjGgCGU2a
+y0KiNrAqCRxwUuWCjUXL6OAIfz2LWOpahHoI7DbuEeVvYjbB6q/6vDJicAEt
+H3T9MV4Nsl4erAG3vbdGHsC56XOjoFXAed5L9DYnoOI2t8+gtn0C9dBp7WRE
+UYp+J3i05L4HyNgrQYULboGglmdGqyWOJ0AJX4hSAtpywJm/7ehYV0YByA+x
+ogXJjkaQdy0MFb8y9fZB32W9D1y5mq4CmxeK1CBlZfcHMHiDPgXqcmPocsjl
+8wQ9G5JxXUGkSu+g28kbQf1EdnkJE+2xLwa1tx3QDqbqGSinRTSDXuVtCpBf
+6NcPskRLtgMwj/LADrBD3eIAWuVDqOHXTz9w7bC/PygqzqsCewqb0ezfTuJB
+yM1JQkVqeQPIfjuP9vRbn4KJZ+hNoHhfbbieeNpFhmpvKmJAo68qFqzbs70I
+DqfwjaB1PLTSAO/qHPZfz6LRBaIpVInyJnn0RfjHrAp0OPKPxklDcs06vwN1
+E+aTzsTGY4eiwLrI86ngi9EcVCNQ1oO0zeAG3P++tcuFGL8Vbg/OUIICZUSD
+hYvy87uCXussnM277kywdNVHKiM2RkehM6eGuJ+I2QFf0OaU94lYz31DravT
+A3NQx5lQU0apAVzpbEWp41zTPPFCRDZqUGQ+MhK7qy7Wg5Ll/VIvvYVza1XZ
+DnpTlQpQPrmGWo9L50GdqhOVpzH7fIlRZjbKmq0t9COy421vgP8AKttK5g==
+
+  "],ExpressionUUID->"dc55d1be-b94b-9a45-9841-a695ed3256ff"]
+},
+WindowSize->{1428, 729.75},
+WindowMargins->{{0, Automatic}, {Automatic, 0}},
+Magnification:>1.6 Inherited,
+FrontEndVersion->"14.3 for Microsoft Windows (64-bit) (July 8, 2025)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"bdbaa583-475a-6e4f-ba52-22f3fbe7763f"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[554, 20, 3684, 93, 867, "Input",ExpressionUUID->"dc55d1be-b94b-9a45-9841-a695ed3256ff"]
+}
+]
+*)
+
