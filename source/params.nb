@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       154,          7]
-NotebookDataLength[      4628,        130]
-NotebookOptionsPosition[      4242,        115]
-NotebookOutlinePosition[      4671,        132]
-CellTagsIndexPosition[      4628,        129]
+NotebookDataLength[      5126,        141]
+NotebookOptionsPosition[      4739,        126]
+NotebookOutlinePosition[      5168,        143]
+CellTagsIndexPosition[      5125,        140]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -92,25 +92,36 @@ Cell[BoxData[
      RowBox[{"0", 
       RowBox[{"(", 
        RowBox[{"\[Pi]", "/", "180"}], ")"}]}]}], ";"}], "\[IndentingNewLine]",
-    "\[IndentingNewLine]"}]}]], "Input",
+    "\[IndentingNewLine]", 
+   RowBox[{"(*", " ", 
+    RowBox[{"parameters", ":", " ", "star"}], " ", "*)"}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"rS", "=", 
+     RowBox[{"3", "GM"}]}], ";"}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"\[Omega]S", "=", 
+     RowBox[{"5", " ", "GM"}]}], ";"}], "\[IndentingNewLine]", 
+   "\[IndentingNewLine]"}]}]], "Input",
  CellChangeTimes->CompressedData["
-1:eJwl0X8sFGAYB3DUcnKhTXYbi9ukG0qz3LCr7uZHTkWplUQOdzo/RvMjZzVd
-Rd0YI7YoSeT8SMW5M+Swu0sXGtpxN85qdlt1OVG3sWjrfZ7+ePfZ8z57332f
-96Wn5sYJ7GxsbNhkgWPp0vLJGguHZaivACmMIy0fiVRabCu45p7QAXZX6rvA
-YAedp4UoL1tCGdxeIfehhWOsZGeCU/yGK9HE8IAuVHeJ8jhNTe7xjGgCGU2a
-y0KiNrAqCRxwUuWCjUXL6OAIfz2LWOpahHoI7DbuEeVvYjbB6q/6vDJicAEt
-H3T9MV4Nsl4erAG3vbdGHsC56XOjoFXAed5L9DYnoOI2t8+gtn0C9dBp7WRE
-UYp+J3i05L4HyNgrQYULboGglmdGqyWOJ0AJX4hSAtpywJm/7ehYV0YByA+x
-ogXJjkaQdy0MFb8y9fZB32W9D1y5mq4CmxeK1CBlZfcHMHiDPgXqcmPocsjl
-8wQ9G5JxXUGkSu+g28kbQf1EdnkJE+2xLwa1tx3QDqbqGSinRTSDXuVtCpBf
-6NcPskRLtgMwj/LADrBD3eIAWuVDqOHXTz9w7bC/PygqzqsCewqb0ezfTuJB
-yM1JQkVqeQPIfjuP9vRbn4KJZ+hNoHhfbbieeNpFhmpvKmJAo68qFqzbs70I
-DqfwjaB1PLTSAO/qHPZfz6LRBaIpVInyJnn0RfjHrAp0OPKPxklDcs06vwN1
-E+aTzsTGY4eiwLrI86ngi9EcVCNQ1oO0zeAG3P++tcuFGL8Vbg/OUIICZUSD
-hYvy87uCXussnM277kywdNVHKiM2RkehM6eGuJ+I2QFf0OaU94lYz31DravT
-A3NQx5lQU0apAVzpbEWp41zTPPFCRDZqUGQ+MhK7qy7Wg5Ll/VIvvYVza1XZ
-DnpTlQpQPrmGWo9L50GdqhOVpzH7fIlRZjbKmq0t9COy421vgP8AKttK5g==
-
+1:eJwl0X1ME0YYBnBAIkUrYKKGBCI0QWiEyUKAVFO1DR9SBqhsmczpAC0MBMXI
+V90WhhOUgDCYbANkrEMpyFD5aAk6C6ZUrIACptAKJSqpUTuKsDWBSZd4z+sf
+l1/e93J3z93xjuUkpjk5ODjEsQHvpSvKR2qsYqGxrgJy+B83P2JyPfdfhYte
+h9tgR6WhHQpc9T5WprJ0luRLujIkP1nFpkrRCTgqrf8ylhkZ3E7qD3Eajg+y
+fXyimiC/SftFBlMXUnUU9rlpcmBj4Rx5u1+6lMUs2VRIeqc5LZ9nKm8lrMDq
+V4YzpUxBnmcu3PT3UDUU/hlQA+1+q/0XsW7s4AC0pYn/6GL6WQ6TxS1bnkFd
+6zDprdc5dTNlqQZnGFp0wRvyN5aRGdNbQqAuxUJWl63fC8ukGSQnuOUUHP+/
+lbzXnpkHpTttZF7yehNM+TqCLL5h7urBvMdSD5z/Kl0D5dOFg5Azv+4hFCzz
+RqE+J4GnRC7/K+SBnZmnVUyu4hxpT14O62WKyovCyU6Xs1D3vSvZFq75HSo9
+o+TQt7xFBaX5gb1QKJt17MN91NvWwLbBZldoU94hjf+8DYSLO4KCoOzsmSrY
+mS8ns/91K76N3OKjpGxQWQ9Ff02Rnb223+CReF4TLN58OdLAjPPoJnXfqhKg
+abtmP6zdYJ+Bd1OlJmgb2lVpxLu6R3zQp3BgmmnepSZTRlJ4M/jHrArybvQ7
+rZuW5Zpwvw/1w5Z97szG3R/FwNroT4/BawOnSG2aug56rgjqqf9mda0HM2k1
+0gWOc8JCuplGq4SU5raH3dRbxSs/eIXDkgV/RTezMTaGHP/kjuQJMzv4OSlP
+fXCE6snXpG1hrG8SdaKZNGeWGOH89askd0hinmJ+FpVNGlUnfjUxO6o+r4Nl
+c1sVvgar+LsFdSv046pVUDmySNr2KKagXnOdVB4P79nOjLGISOHE5fxApijJ
+sQCO8oXfSJ6yc98UkPIXEyVwcc5CyrI0VfDS5AxZezPiZxhX5/sL9GhtbIaR
+J4dJ7rh5BnLS3U1QMFX6Opa5si5pHhpD367CAwVBdsh9ofWKQ/8/Mzl6P/kx
+DN1xjex42eAYz7T395K+AYku0LnhR/I90Aa2Mg==
   "],ExpressionUUID->"dc55d1be-b94b-9a45-9841-a695ed3256ff"]
 },
 WindowSize->{1428, 729.75},
@@ -131,7 +142,7 @@ CellTagsIndex->{}
 *)
 (*NotebookFileOutline
 Notebook[{
-Cell[554, 20, 3684, 93, 867, "Input",ExpressionUUID->"dc55d1be-b94b-9a45-9841-a695ed3256ff"]
+Cell[554, 20, 4181, 104, 988, "Input",ExpressionUUID->"dc55d1be-b94b-9a45-9841-a695ed3256ff"]
 }
 ]
 *)
